@@ -1,6 +1,6 @@
 {
   "n_train": 2447,
-  "n_test_holdout": 647,
+  "n_test_holdout": 650,
   "train_seasons": [
     2012,
     2013,
@@ -23,34 +23,34 @@
   "n_draws_in_holdout": 7,
   "win_probability": {
     "elo_only": {
-      "brier": 0.1987043035018973,
-      "log_loss": 0.5738242462429468
+      "brier": 0.1990883436846978,
+      "log_loss": 0.5746803983953737
     },
     "margin_model": {
-      "brier": 0.19611509653772918,
-      "log_loss": 0.57312873113673
+      "brier": 0.1979628218126021,
+      "log_loss": 0.5773910157993823
     },
     "blended": {
-      "brier": 0.19455308861900816,
-      "log_loss": 0.5671721992715595
+      "brier": 0.19592210363429446,
+      "log_loss": 0.570208997897975
     }
   },
-  "margin_mae": 27.18500994970098,
-  "total_mae": 22.805463858697294,
-  "margin_residual_std": 30.32498809204213,
+  "margin_mae": 27.135753266226786,
+  "total_mae": 22.74228290264423,
+  "margin_residual_std": 30.388114670748706,
   "total_line": 169.5,
   "total_over_under": {
-    "brier": 0.24675448309703146,
-    "accuracy": 0.5873261205564142,
-    "actual_over_rate": 0.5255023183925811
+    "brier": 0.24533764378599257,
+    "accuracy": 0.5815384615384616,
+    "actual_over_rate": 0.5261538461538462
   },
   "baselines": {
-    "always_home_accuracy": 0.578125,
-    "home_win_rate_holdout": 0.578125,
-    "mean_margin_mae": 31.730114596367248,
-    "mean_total_mae": 23.53799214127762
+    "always_home_accuracy": 0.5754276827371695,
+    "home_win_rate_holdout": 0.5754276827371695,
+    "mean_margin_mae": 31.655898902895228,
+    "mean_total_mae": 23.607197510295183
   },
-  "model_accuracy": 0.6921875,
-  "trained_as_of": "2026-09-12",
+  "model_accuracy": 0.6920684292379471,
+  "trained_as_of": "2026-09-26",
   "teams": 18
 }

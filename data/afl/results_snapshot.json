@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-09-15",
+  "captured_at": "2026-10-01",
   "years": {
     "2025": {
       "37091": {
@@ -1727,6 +1727,18 @@
       "38726": {
         "home_score": 144,
         "away_score": 91
+      },
+      "38728": {
+        "home_score": 71,
+        "away_score": 83
+      },
+      "38727": {
+        "home_score": 122,
+        "away_score": 131
+      },
+      "38729": {
+        "home_score": 89,
+        "away_score": 96
       }
     }
   }
