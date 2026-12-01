@@ -6,20 +6,20 @@
     "n_test_holdout": 200,
     "blend_alpha": 0.55,
     "calibration_applied": false,
-    "dixon_coles_home_adv": 0.13635617395718788,
-    "dixon_coles_rho": -0.0035872630905260027,
+    "dixon_coles_home_adv": 0.1363443484187243,
+    "dixon_coles_rho": -0.003587103957525008,
     "brier": {
-      "dixon_coles_only": 0.6521657818389167,
+      "dixon_coles_only": 0.652160934463636,
       "elo_only": 0.6453595459161116,
-      "blended": 0.6381951816514966,
-      "blended_calibrated": 0.6381951816514966,
+      "blended": 0.6381930404045605,
+      "blended_calibrated": 0.6381930404045605,
       "market": 0.632820813528198
     },
     "log_loss": {
-      "dixon_coles_only": 1.0748687646241266,
+      "dixon_coles_only": 1.0748623190711624,
       "elo_only": 1.067212793783373,
-      "blended": 1.0559435671997015,
-      "blended_calibrated": 1.0559435671997015,
+      "blended": 1.0559407208900458,
+      "blended_calibrated": 1.0559407208900458,
       "market": 1.049216232826555
     },
     "value_betting_sim": {
@@ -51,45 +51,45 @@
     "league": "England - Championship",
     "n_train": 2878,
     "n_test_holdout": 300,
-    "blend_alpha": 0.65,
+    "blend_alpha": 0.6000000000000001,
     "calibration_applied": true,
-    "dixon_coles_home_adv": 0.27157444952959087,
-    "dixon_coles_rho": 0.014810151166397102,
+    "dixon_coles_home_adv": 0.27159094665654016,
+    "dixon_coles_rho": 0.014800963777320174,
     "brier": {
-      "dixon_coles_only": 0.6718591780154445,
+      "dixon_coles_only": 0.6719132556115295,
       "elo_only": 0.6588883777655684,
-      "blended": 0.6566463970922823,
-      "blended_calibrated": 0.6628797500388686,
+      "blended": 0.65543707019498,
+      "blended_calibrated": 0.6628372705179435,
       "market": 0.625964012823233
     },
     "log_loss": {
-      "dixon_coles_only": 1.1061954332233859,
+      "dixon_coles_only": 1.106279986190047,
       "elo_only": 1.089350375653457,
-      "blended": 1.0859428252659513,
-      "blended_calibrated": 1.094464362469472,
+      "blended": 1.0844346023830989,
+      "blended_calibrated": 1.0946614165729085,
       "market": 1.0385562448449015
     },
     "value_betting_sim": {
       "home": {
-        "n_bets": 112,
-        "staked": 112.0,
+        "n_bets": 111,
+        "staked": 111.0,
         "returned": 83.47,
-        "roi": -0.25473214285714285,
-        "win_rate": 0.25
+        "roi": -0.24801801801801804,
+        "win_rate": 0.25225225225225223
       },
       "draw": {
-        "n_bets": 100,
-        "staked": 100.0,
-        "returned": 116.67,
-        "roi": 0.16670000000000001,
-        "win_rate": 0.29
+        "n_bets": 109,
+        "staked": 109.0,
+        "returned": 128.5,
+        "roi": 0.17889908256880735,
+        "win_rate": 0.29357798165137616
       },
       "away": {
-        "n_bets": 62,
-        "staked": 62.0,
+        "n_bets": 58,
+        "staked": 58.0,
         "returned": 42.7,
-        "roi": -0.3112903225806451,
-        "win_rate": 0.12903225806451613
+        "roi": -0.26379310344827583,
+        "win_rate": 0.13793103448275862
       }
     }
   },
@@ -100,20 +100,20 @@
     "n_test_holdout": 206,
     "blend_alpha": 0.8,
     "calibration_applied": false,
-    "dixon_coles_home_adv": 0.24028050009384536,
-    "dixon_coles_rho": 0.018056577834613934,
+    "dixon_coles_home_adv": 0.2402859269159195,
+    "dixon_coles_rho": 0.01807822996424418,
     "brier": {
-      "dixon_coles_only": 0.5926868122649237,
+      "dixon_coles_only": 0.5926929530448835,
       "elo_only": 0.6052311508699445,
-      "blended": 0.5903358308458361,
-      "blended_calibrated": 0.5903358308458361,
+      "blended": 0.5903399121590697,
+      "blended_calibrated": 0.5903399121590697,
       "market": 0.5752448955775424
     },
     "log_loss": {
-      "dixon_coles_only": 0.9975146509394208,
+      "dixon_coles_only": 0.9975217677818241,
       "elo_only": 1.0167647632135275,
-      "blended": 0.9944110005882874,
-      "blended_calibrated": 0.9944110005882874,
+      "blended": 0.9944156609357788,
+      "blended_calibrated": 0.9944156609357788,
       "market": 0.9709549450699456
     },
     "value_betting_sim": {
@@ -147,20 +147,20 @@
     "n_test_holdout": 253,
     "blend_alpha": 0.7000000000000001,
     "calibration_applied": false,
-    "dixon_coles_home_adv": 0.3321648376727629,
-    "dixon_coles_rho": -0.02590403763141573,
+    "dixon_coles_home_adv": 0.3321877634577084,
+    "dixon_coles_rho": -0.025906762879053042,
     "brier": {
-      "dixon_coles_only": 0.6337280654469153,
+      "dixon_coles_only": 0.6337166876715166,
       "elo_only": 0.6534739672145748,
-      "blended": 0.631572925769758,
-      "blended_calibrated": 0.631572925769758,
+      "blended": 0.6315665702822635,
+      "blended_calibrated": 0.6315665702822635,
       "market": 0.5916777448449292
     },
     "log_loss": {
-      "dixon_coles_only": 1.0543337129066017,
+      "dixon_coles_only": 1.0543160690808726,
       "elo_only": 1.0770209284506642,
-      "blended": 1.0516292069856998,
-      "blended_calibrated": 1.0516292069856998,
+      "blended": 1.0516188474229533,
+      "blended_calibrated": 1.0516188474229533,
       "market": 0.9911999614389854
     },
     "value_betting_sim": {
@@ -194,20 +194,20 @@
     "n_test_holdout": 200,
     "blend_alpha": 0.65,
     "calibration_applied": false,
-    "dixon_coles_home_adv": 0.13457087275202503,
-    "dixon_coles_rho": -0.07321143277637294,
+    "dixon_coles_home_adv": 0.13456872204064746,
+    "dixon_coles_rho": -0.07322064550517228,
     "brier": {
-      "dixon_coles_only": 0.582364488021719,
+      "dixon_coles_only": 0.5823608038898471,
       "elo_only": 0.6078053793806844,
-      "blended": 0.5851631779955117,
-      "blended_calibrated": 0.5851631779955117,
+      "blended": 0.585160110340103,
+      "blended_calibrated": 0.585160110340103,
       "market": 0.5613327945849284
     },
     "log_loss": {
-      "dixon_coles_only": 0.9778257101332215,
+      "dixon_coles_only": 0.9778203422279148,
       "elo_only": 1.0207083255612475,
-      "blended": 0.9846647157236598,
-      "blended_calibrated": 0.9846647157236598,
+      "blended": 0.984660756602197,
+      "blended_calibrated": 0.984660756602197,
       "market": 0.953524239169291
     },
     "value_betting_sim": {
@@ -239,45 +239,45 @@
     "league": "Italy - Serie B",
     "n_train": 2030,
     "n_test_holdout": 200,
-    "blend_alpha": 0.55,
+    "blend_alpha": 0.5,
     "calibration_applied": false,
-    "dixon_coles_home_adv": 0.1860230809727527,
-    "dixon_coles_rho": -0.11327373843880502,
+    "dixon_coles_home_adv": 0.1860285812887357,
+    "dixon_coles_rho": -0.11326945184700588,
     "brier": {
-      "dixon_coles_only": 0.6410963558425117,
+      "dixon_coles_only": 0.6411071098875959,
       "elo_only": 0.632333176866875,
-      "blended": 0.6302484384753206,
-      "blended_calibrated": 0.6302484384753206,
+      "blended": 0.62974386395704,
+      "blended_calibrated": 0.62974386395704,
       "market": 0.5972311675093229
     },
     "log_loss": {
-      "dixon_coles_only": 1.0613321343715318,
+      "dixon_coles_only": 1.0613464472944198,
       "elo_only": 1.0470882526583047,
-      "blended": 1.0461334484547602,
-      "blended_calibrated": 1.0461334484547602,
+      "blended": 1.0453395604560556,
+      "blended_calibrated": 1.0453395604560556,
       "market": 1.0021057314743307
     },
     "value_betting_sim": {
       "home": {
-        "n_bets": 51,
-        "staked": 51.0,
-        "returned": 44.019999999999996,
-        "roi": -0.1368627450980393,
-        "win_rate": 0.29411764705882354
+        "n_bets": 46,
+        "staked": 46.0,
+        "returned": 42.41,
+        "roi": -0.07804347826086964,
+        "win_rate": 0.30434782608695654
       },
       "draw": {
-        "n_bets": 135,
-        "staked": 135.0,
-        "returned": 117.39999999999999,
-        "roi": -0.13037037037037044,
-        "win_rate": 0.25925925925925924
+        "n_bets": 147,
+        "staked": 147.0,
+        "returned": 126.39999999999999,
+        "roi": -0.14013605442176877,
+        "win_rate": 0.2585034013605442
       },
       "away": {
-        "n_bets": 61,
-        "staked": 61.0,
+        "n_bets": 59,
+        "staked": 59.0,
         "returned": 52.279999999999994,
-        "roi": -0.14295081967213125,
-        "win_rate": 0.19672131147540983
+        "roi": -0.11389830508474587,
+        "win_rate": 0.2033898305084746
       }
     }
   },
@@ -288,20 +288,20 @@
     "n_test_holdout": 158,
     "blend_alpha": 1.0,
     "calibration_applied": false,
-    "dixon_coles_home_adv": 0.17111099276720915,
-    "dixon_coles_rho": -0.13067268950252126,
+    "dixon_coles_home_adv": 0.17110956962589544,
+    "dixon_coles_rho": -0.13068542818466253,
     "brier": {
-      "dixon_coles_only": 0.5876486961872192,
+      "dixon_coles_only": 0.5876716010819362,
       "elo_only": 0.60786305388916,
-      "blended": 0.587648696187219,
-      "blended_calibrated": 0.587648696187219,
+      "blended": 0.5876716010819363,
+      "blended_calibrated": 0.5876716010819363,
       "market": 0.5781892163486677
     },
     "log_loss": {
-      "dixon_coles_only": 0.9881138818155231,
+      "dixon_coles_only": 0.9881424937400364,
       "elo_only": 1.0152557931620614,
-      "blended": 0.9881138818155231,
-      "blended_calibrated": 0.9881138818155231,
+      "blended": 0.9881424937400364,
+      "blended_calibrated": 0.9881424937400364,
       "market": 0.9748202136964558
     },
     "value_betting_sim": {
@@ -335,20 +335,20 @@
     "n_test_holdout": 167,
     "blend_alpha": 1.0,
     "calibration_applied": false,
-    "dixon_coles_home_adv": 0.19475725954164297,
-    "dixon_coles_rho": -0.08888599414867665,
+    "dixon_coles_home_adv": 0.19477005733794314,
+    "dixon_coles_rho": -0.08887417343017422,
     "brier": {
-      "dixon_coles_only": 0.6659232952998899,
+      "dixon_coles_only": 0.665890446654902,
       "elo_only": 0.6727132802273047,
-      "blended": 0.6659232952998899,
-      "blended_calibrated": 0.6659232952998899,
+      "blended": 0.665890446654902,
+      "blended_calibrated": 0.665890446654902,
       "market": 0.629682093938994
     },
     "log_loss": {
-      "dixon_coles_only": 1.100005802052456,
+      "dixon_coles_only": 1.099956361769607,
       "elo_only": 1.109570562810493,
-      "blended": 1.100005802052456,
-      "blended_calibrated": 1.100005802052456,
+      "blended": 1.099956361769607,
+      "blended_calibrated": 1.099956361769607,
       "market": 1.0457085618026842
     },
     "value_betting_sim": {
@@ -382,20 +382,20 @@
     "n_test_holdout": 163,
     "blend_alpha": 0.9500000000000001,
     "calibration_applied": false,
-    "dixon_coles_home_adv": 0.1539054459544586,
-    "dixon_coles_rho": -0.07023932197783726,
+    "dixon_coles_home_adv": 0.15388476465494919,
+    "dixon_coles_rho": -0.07020014880091636,
     "brier": {
-      "dixon_coles_only": 0.623074315717143,
+      "dixon_coles_only": 0.6230754709266064,
       "elo_only": 0.6268281681712891,
-      "blended": 0.6215732060597047,
-      "blended_calibrated": 0.6215732060597047,
+      "blended": 0.6215741151108517,
+      "blended_calibrated": 0.6215741151108517,
       "market": 0.6108491282362899
     },
     "log_loss": {
-      "dixon_coles_only": 1.0314569851352289,
+      "dixon_coles_only": 1.0314595291759072,
       "elo_only": 1.0381024049869207,
-      "blended": 1.0293644870203238,
-      "blended_calibrated": 1.0293644870203238,
+      "blended": 1.0293665758963868,
+      "blended_calibrated": 1.0293665758963868,
       "market": 1.0142884959066434
     },
     "value_betting_sim": {
@@ -429,20 +429,20 @@
     "n_test_holdout": 171,
     "blend_alpha": 0.7000000000000001,
     "calibration_applied": false,
-    "dixon_coles_home_adv": 0.25593353846040945,
-    "dixon_coles_rho": 0.023035719306226807,
+    "dixon_coles_home_adv": 0.2559608518753458,
+    "dixon_coles_rho": 0.02292950414134378,
     "brier": {
-      "dixon_coles_only": 0.673429954805538,
+      "dixon_coles_only": 0.6734425324314275,
       "elo_only": 0.6462667145158484,
-      "blended": 0.6576674108756938,
-      "blended_calibrated": 0.6576674108756938,
+      "blended": 0.6576762790409578,
+      "blended_calibrated": 0.6576762790409578,
       "market": 0.6471146245524468
     },
     "log_loss": {
-      "dixon_coles_only": 1.1074332553658885,
+      "dixon_coles_only": 1.107446839899079,
       "elo_only": 1.0650229082798996,
-      "blended": 1.0843695519158019,
-      "blended_calibrated": 1.0843695519158019,
+      "blended": 1.0843804283337237,
+      "blended_calibrated": 1.0843804283337237,
       "market": 1.0673267214133928
     },
     "value_betting_sim": {
@@ -476,20 +476,20 @@
     "n_test_holdout": 170,
     "blend_alpha": 0.8,
     "calibration_applied": false,
-    "dixon_coles_home_adv": 0.23959509431620726,
-    "dixon_coles_rho": -0.08347408074405827,
+    "dixon_coles_home_adv": 0.23960738908943488,
+    "dixon_coles_rho": -0.0834634942274804,
     "brier": {
-      "dixon_coles_only": 0.5981518860424958,
+      "dixon_coles_only": 0.5981472871589081,
       "elo_only": 0.6118628826133398,
-      "blended": 0.5935570767611977,
-      "blended_calibrated": 0.5935570767611977,
+      "blended": 0.5935528354538485,
+      "blended_calibrated": 0.5935528354538485,
       "market": 0.5831967673402597
     },
     "log_loss": {
-      "dixon_coles_only": 1.00183149601433,
+      "dixon_coles_only": 1.0018291491064832,
       "elo_only": 1.0206658305571794,
-      "blended": 0.9939255769569225,
-      "blended_calibrated": 0.9939255769569225,
+      "blended": 0.9939214214776456,
+      "blended_calibrated": 0.9939214214776456,
       "market": 0.9828096942253884
     },
     "value_betting_sim": {
@@ -523,20 +523,20 @@
     "n_test_holdout": 170,
     "blend_alpha": 1.0,
     "calibration_applied": false,
-    "dixon_coles_home_adv": 0.19687511307890612,
-    "dixon_coles_rho": 0.035040371084641905,
+    "dixon_coles_home_adv": 0.19691833826727576,
+    "dixon_coles_rho": 0.035038900617070774,
     "brier": {
-      "dixon_coles_only": 0.5764823697275855,
+      "dixon_coles_only": 0.5764798527564705,
       "elo_only": 0.5768821435617747,
-      "blended": 0.5764823697275855,
-      "blended_calibrated": 0.5764823697275855,
+      "blended": 0.5764798527564705,
+      "blended_calibrated": 0.5764798527564705,
       "market": 0.5644811501924303
     },
     "log_loss": {
-      "dixon_coles_only": 0.9669671441478711,
+      "dixon_coles_only": 0.9669605320702628,
       "elo_only": 0.9683802912754856,
-      "blended": 0.9669671441478713,
-      "blended_calibrated": 0.9669671441478713,
+      "blended": 0.9669605320702628,
+      "blended_calibrated": 0.9669605320702628,
       "market": 0.9469810592792549
     },
     "value_betting_sim": {
@@ -570,20 +570,20 @@
     "n_test_holdout": 174,
     "blend_alpha": 0.45,
     "calibration_applied": false,
-    "dixon_coles_home_adv": 0.24749672775023576,
-    "dixon_coles_rho": -0.07397372002168598,
+    "dixon_coles_home_adv": 0.2474265770676811,
+    "dixon_coles_rho": -0.07399864691789598,
     "brier": {
-      "dixon_coles_only": 0.611553357425274,
+      "dixon_coles_only": 0.6115473450053268,
       "elo_only": 0.6338163665578278,
-      "blended": 0.6121519440544076,
-      "blended_calibrated": 0.6121519440544076,
+      "blended": 0.6121491534686232,
+      "blended_calibrated": 0.6121491534686232,
       "market": 0.5891660887423044
     },
     "log_loss": {
-      "dixon_coles_only": 1.0186294415881694,
+      "dixon_coles_only": 1.0186203101453162,
       "elo_only": 1.0493254458347465,
-      "blended": 1.0209822701453672,
-      "blended_calibrated": 1.0209822701453672,
+      "blended": 1.0209775099837097,
+      "blended_calibrated": 1.0209775099837097,
       "market": 0.9864684061923514
     },
     "value_betting_sim": {
@@ -617,20 +617,20 @@
     "n_test_holdout": 127,
     "blend_alpha": 0.30000000000000004,
     "calibration_applied": false,
-    "dixon_coles_home_adv": 0.2649360492965853,
-    "dixon_coles_rho": 0.04081762941768448,
+    "dixon_coles_home_adv": 0.2649376772222211,
+    "dixon_coles_rho": 0.0408126330762431,
     "brier": {
-      "dixon_coles_only": 0.5532283710258982,
+      "dixon_coles_only": 0.5532295879689741,
       "elo_only": 0.5937136476623041,
-      "blended": 0.5707445673942148,
-      "blended_calibrated": 0.5707445673942148,
+      "blended": 0.5707446612065903,
+      "blended_calibrated": 0.5707446612065903,
       "market": 0.5507069706609015
     },
     "log_loss": {
-      "dixon_coles_only": 0.9398277459356039,
+      "dixon_coles_only": 0.939830447485389,
       "elo_only": 0.9977304055622557,
-      "blended": 0.9661107979526325,
-      "blended_calibrated": 0.9661107979526325,
+      "blended": 0.9661110713999697,
+      "blended_calibrated": 0.9661110713999697,
       "market": 0.9362914769366237
     },
     "value_betting_sim": {
@@ -664,20 +664,20 @@
     "n_test_holdout": 170,
     "blend_alpha": 0.25,
     "calibration_applied": false,
-    "dixon_coles_home_adv": 0.25738486427899204,
-    "dixon_coles_rho": -0.07203258606371603,
+    "dixon_coles_home_adv": 0.257384999191024,
+    "dixon_coles_rho": -0.07202932194585002,
     "brier": {
-      "dixon_coles_only": 0.5988828493378919,
+      "dixon_coles_only": 0.5988837039538345,
       "elo_only": 0.6348521584218695,
-      "blended": 0.620175863344171,
-      "blended_calibrated": 0.620175863344171,
+      "blended": 0.6201762334738937,
+      "blended_calibrated": 0.6201762334738937,
       "market": 0.5827929942555585
     },
     "log_loss": {
-      "dixon_coles_only": 1.0020702339364238,
+      "dixon_coles_only": 1.0020726193503087,
       "elo_only": 1.0481794355925642,
-      "blended": 1.0285613858093092,
-      "blended_calibrated": 1.0285613858093092,
+      "blended": 1.0285621876026623,
+      "blended_calibrated": 1.0285621876026623,
       "market": 0.9738721359636633
     },
     "value_betting_sim": {
@@ -711,20 +711,20 @@
     "n_test_holdout": 125,
     "blend_alpha": 1.0,
     "calibration_applied": false,
-    "dixon_coles_home_adv": 0.16784160440979157,
-    "dixon_coles_rho": 0.018345341826082606,
+    "dixon_coles_home_adv": 0.16785748657852118,
+    "dixon_coles_rho": 0.018342958861223883,
     "brier": {
-      "dixon_coles_only": 0.6107951285912935,
+      "dixon_coles_only": 0.6107909506729131,
       "elo_only": 0.615731980032027,
-      "blended": 0.6107951285912935,
-      "blended_calibrated": 0.6107951285912935,
+      "blended": 0.6107909506729131,
+      "blended_calibrated": 0.6107909506729131,
       "market": 0.608936487770838
     },
     "log_loss": {
-      "dixon_coles_only": 1.017361992813049,
+      "dixon_coles_only": 1.0173534241713025,
       "elo_only": 1.0231900195929187,
-      "blended": 1.017361992813049,
-      "blended_calibrated": 1.017361992813049,
+      "blended": 1.0173534241713025,
+      "blended_calibrated": 1.0173534241713025,
       "market": 1.0072346007069948
     },
     "value_betting_sim": {
@@ -758,20 +758,20 @@
     "n_test_holdout": 303,
     "blend_alpha": 0.45,
     "calibration_applied": false,
-    "dixon_coles_home_adv": 0.4150255694126329,
-    "dixon_coles_rho": -0.07047204667559054,
+    "dixon_coles_home_adv": 0.4150256357568804,
+    "dixon_coles_rho": -0.07047186103859253,
     "brier": {
-      "dixon_coles_only": 0.6630022085239492,
+      "dixon_coles_only": 0.6630022861389161,
       "elo_only": 0.6561811504440445,
-      "blended": 0.6456046249063312,
-      "blended_calibrated": 0.6456046249063312,
+      "blended": 0.6456046506211635,
+      "blended_calibrated": 0.6456046506211635,
       "market": 0.6148353446568858
     },
     "log_loss": {
-      "dixon_coles_only": 1.0923686366179783,
+      "dixon_coles_only": 1.0923687435851992,
       "elo_only": 1.083793023369994,
-      "blended": 1.069499213363271,
-      "blended_calibrated": 1.069499213363271,
+      "blended": 1.0694992501885656,
+      "blended_calibrated": 1.0694992501885656,
       "market": 1.0242869832593704
     },
     "value_betting_sim": {
@@ -805,20 +805,20 @@
     "n_test_holdout": 211,
     "blend_alpha": 1.0,
     "calibration_applied": false,
-    "dixon_coles_home_adv": 0.351360487396552,
-    "dixon_coles_rho": -0.015855799414357302,
+    "dixon_coles_home_adv": 0.3513726950578519,
+    "dixon_coles_rho": -0.01584980236762455,
     "brier": {
-      "dixon_coles_only": 0.6122971429464632,
+      "dixon_coles_only": 0.6123057983080005,
       "elo_only": 0.6367115699944369,
-      "blended": 0.6122971429464632,
-      "blended_calibrated": 0.6122971429464632,
+      "blended": 0.6123057983080005,
+      "blended_calibrated": 0.6123057983080005,
       "market": 0.5844690123144386
     },
     "log_loss": {
-      "dixon_coles_only": 1.0270321959243898,
+      "dixon_coles_only": 1.027051243887678,
       "elo_only": 1.0578100133607349,
-      "blended": 1.0270321959243898,
-      "blended_calibrated": 1.0270321959243898,
+      "blended": 1.027051243887678,
+      "blended_calibrated": 1.027051243887678,
       "market": 0.9853402318085835
     },
     "value_betting_sim": {
@@ -852,20 +852,20 @@
     "n_test_holdout": 304,
     "blend_alpha": 0.30000000000000004,
     "calibration_applied": false,
-    "dixon_coles_home_adv": 0.2554396470618254,
-    "dixon_coles_rho": -0.05232868602247903,
+    "dixon_coles_home_adv": 0.25543156153602686,
+    "dixon_coles_rho": -0.05231629437673264,
     "brier": {
-      "dixon_coles_only": 0.6353066916620286,
+      "dixon_coles_only": 0.6353060088508155,
       "elo_only": 0.6506114231468968,
-      "blended": 0.6410095073988892,
-      "blended_calibrated": 0.6410095073988892,
+      "blended": 0.6410090139765805,
+      "blended_calibrated": 0.6410090139765805,
       "market": 0.611944672961035
     },
     "log_loss": {
-      "dixon_coles_only": 1.0513307317982061,
+      "dixon_coles_only": 1.051329685742,
       "elo_only": 1.0730609446115917,
-      "blended": 1.0592899209516944,
-      "blended_calibrated": 1.0592899209516944,
+      "blended": 1.0592892297173075,
+      "blended_calibrated": 1.0592892297173075,
       "market": 1.0200468716133009
     },
     "value_betting_sim": {
@@ -899,20 +899,20 @@
     "n_test_holdout": 183,
     "blend_alpha": 1.0,
     "calibration_applied": false,
-    "dixon_coles_home_adv": 0.21842913378563197,
-    "dixon_coles_rho": -0.07627796877659537,
+    "dixon_coles_home_adv": 0.21843520986530196,
+    "dixon_coles_rho": -0.07627000653949902,
     "brier": {
-      "dixon_coles_only": 0.6209659113289345,
+      "dixon_coles_only": 0.6209642558936569,
       "elo_only": 0.6217759466846875,
-      "blended": 0.6209659113289344,
-      "blended_calibrated": 0.6209659113289344,
+      "blended": 0.6209642558936569,
+      "blended_calibrated": 0.6209642558936569,
       "market": 0.5749176567731408
     },
     "log_loss": {
-      "dixon_coles_only": 1.0365770615415042,
+      "dixon_coles_only": 1.036574554563428,
       "elo_only": 1.0384165744407416,
-      "blended": 1.036577061541504,
-      "blended_calibrated": 1.036577061541504,
+      "blended": 1.036574554563428,
+      "blended_calibrated": 1.036574554563428,
       "market": 0.9700748576022736
     },
     "value_betting_sim": {
